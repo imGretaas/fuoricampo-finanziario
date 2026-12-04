@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fuorigioco Finanziario">
+  <title>Fuorigioco Finanziario</title>
+  <!-- fondo: navy dell'app -->
+  <rect width="64" height="64" rx="15" fill="#34446e"/>
+  <!-- linea del fuorigioco -->
+  <path d="M8 52.5h48" stroke="#aebde6" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4.5 4.5" opacity=".7"/>
+  <!-- asta della bandierina -->
+  <path d="M19 11v41" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <!-- bandierina a scacchi (segnalazione di fuorigioco) -->
+  <g transform="translate(21 11)">
+    <path d="M0 0h24c1.1 0 2 .9 2 2v16c0 1.1-.9 2-2 2H0z" fill="#fff"/>
+    <path d="M0 0h13v10H0zM13 10h13v8c0 1.1-.9 2-2 2H13z" fill="#f0b35a"/>
+  </g>
+  <!-- moneta: la cassa comune -->
+  <circle cx="44" cy="44" r="11" fill="#2a9466" stroke="#34446e" stroke-width="3"/>
+  <path d="M47.6 39.6a5.2 5.2 0 1 0 0 8.8M38.6 42.6h6.2M38.6 45.4h6.2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+</svg>
